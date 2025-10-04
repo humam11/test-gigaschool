@@ -44,11 +44,12 @@ document.addEventListener('DOMContentLoaded', function() {
     // Функция для добавления случайного факта о себе
     function addRandomFact() {
         const facts = [
-            "Люблю изучать новые технологии каждую неделю!",
-            "Мой первый сайт был создан в 2015 году.",
-            "Увлекаюсь фотографией пейзажей.",
-            "Изучаю японский язык в свободное время.",
-            "Собрал свой первый компьютер в 12 лет."
+            "Сертифицированный разработчик JavaScript на профессиональном уровне!",
+            "Призер Межрегиональной олимпиады по информатике среди студентов вузов Челябинска.",
+            "Специализируюсь на Fullstack-разработке с использованием современных технологий.",
+            "Имею глубокие знания в работе с базами данных SQL Server и MongoDB.",
+            "Создаю проекты, сочетающие PostgreSQL для статических данных и MongoDB для документов.",
+            "Сертификат JavaScript получен после 53 часов интенсивного обучения на W3Schools."
         ];
         
         const randomFact = facts[Math.floor(Math.random() * facts.length)];
@@ -92,33 +93,6 @@ document.addEventListener('DOMContentLoaded', function() {
     factButton.addEventListener('click', addRandomFact);
     aboutSection.appendChild(factButton);
     
-    // Функция для изменения темы (дополнительная интерактивность)
-    function toggleTheme() {
-        const body = document.body;
-        const container = document.querySelector('.container');
-        
-        if (body.classList.contains('dark-theme')) {
-            body.classList.remove('dark-theme');
-            container.style.background = '#ffffff';
-            container.style.color = '#333';
-        } else {
-            body.classList.add('dark-theme');
-            container.style.background = '#2c3e50';
-            container.style.color = '#ecf0f1';
-        }
-    }
-    
-    // Добавляем кнопку смены темы
-    const themeButton = document.createElement('button');
-    themeButton.textContent = 'Переключить тему';
-    themeButton.className = 'toggle-btn';
-    themeButton.style.position = 'fixed';
-    themeButton.style.top = '20px';
-    themeButton.style.right = '20px';
-    themeButton.style.zIndex = '1000';
-    
-    themeButton.addEventListener('click', toggleTheme);
-    document.body.appendChild(themeButton);
     
     // Анимация появления элементов при прокрутке
     const observerOptions = {
