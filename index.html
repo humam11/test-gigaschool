@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>О себе - Алексей Иванов</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Алексей Иванов</h1>
+            <div class="photo-container">
+                <img src="https://via.placeholder.com/200x200/4a90e2/ffffff?text=AI" alt="Моя фотография" class="photo">
+            </div>
+        </header>
+
+        <main>
+            <section class="about">
+                <h2>О себе</h2>
+                <p>Привет! Меня зовут Алексей, и я увлеченный разработчик с опытом работы в веб-технологиях. 
+                Я люблю создавать красивые и функциональные веб-приложения, изучать новые технологии 
+                и делиться знаниями с другими разработчиками.</p>
+                
+                <p>В свободное время я занимаюсь фотографией, читаю техническую литературу и изучаю 
+                новые языки программирования. Также увлекаюсь спортом и путешествиями.</p>
+            </section>
+
+            <section class="interests">
+                <h2>Мои интересы</h2>
+                <ul>
+                    <li>Веб-разработка</li>
+                    <li>Фотография</li>
+                    <li>Путешествия</li>
+                    <li>Спорт</li>
+                    <li>Чтение</li>
+                </ul>
+            </section>
+
+            <section class="skills">
+                <h2>Навыки</h2>
+                <button id="toggleSkills" class="toggle-btn">Показать навыки</button>
+                <div id="skillsList" class="skills-list hidden">
+                    <ul>
+                        <li>HTML5 & CSS3</li>
+                        <li>JavaScript (ES6+)</li>
+                        <li>React.js</li>
+                        <li>Node.js</li>
+                        <li>Python</li>
+                        <li>Git</li>
+                        <li>SQL</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="favorites">
+                <h2>Любимые книги</h2>
+                <button id="toggleBooks" class="toggle-btn">Показать список</button>
+                <div id="booksList" class="books-list hidden">
+                    <ul>
+                        <li>"Чистый код" - Роберт Мартин</li>
+                        <li>"JavaScript: Подробное руководство" - Дэвид Флэнаган</li>
+                        <li>"Вы не знаете JS" - Кайл Симпсон</li>
+                        <li>"Грокаем алгоритмы" - Адитья Бхаргава</li>
+                        <li>"Архитектура компьютера" - Эндрю Таненбаум</li>
+                    </ul>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2024 Алексей Иванов. Все права защищены.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
