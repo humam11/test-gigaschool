@@ -64,14 +64,21 @@ document.addEventListener('DOMContentLoaded', function() {
         
         // Добавляем стили
         factElement.style.cssText = `
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
+            background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+            color: #222;
             padding: 20px;
             border-radius: 10px;
             margin: 20px 0;
             text-align: center;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
         `;
+        
+        // Белый текст для p, чтобы выделялся на фоне
+        factElement.querySelector('p').style.color = 'white';
+        factElement.querySelector('p').style.background = 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)';
+        factElement.querySelector('p').style.padding = '10px';
+        factElement.querySelector('p').style.borderRadius = '8px';
+        factElement.querySelector('p').style.display = 'inline-block';
         
         // Вставляем после секции about
         const aboutSection = document.querySelector('.about');
